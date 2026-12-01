@@ -28,19 +28,19 @@ Looking for a Software Engineer / Full-Stack Developer internship, available Apr
 #### **[PrePro 68 Bootcamp Platform](https://github.com/PrePro68/prepro68-monorepo)** · Jan – Jun 2025
 *Full-Stack Developer* — Platform for KMITL IT's pre-programming bootcamp for incoming students.
 - Wrote about half of the team's commits on a Next.js and Hono (Cloudflare Workers) monorepo using Drizzle ORM and Cloudflare D1.
-- Built video lessons with progress tracking, recording progress for 175 students on the most-used lesson.
-- Built an internal messaging feature with read status and debounced user search.
-- Built onsite registration with auto-saved drafts, plus most of the merchandise ordering flow.
+- Built video lessons with progress tracking; a May 2025 snapshot shows progress records for 175 students on one lesson.
+- Built an internal messaging feature (send and inbox) with debounced recipient search.
+- Built onsite registration with auto-saved drafts, plus most of the main merchandise shop's ordering pages and API.
 
 #### **[ITCAMP 22 Web Platform](https://github.com/itcamp22-tech/itcamp22-website)** · Feb – Mar 2026
 *Full-Stack Developer* — Website for KMITL IT's tech camp for high school students.
 - Built most of the multi-step admission confirmation form with auto-saved drafts and file uploads to Cloudflare R2 (Next.js 16, Hono, D1).
 - Integrated SlipOK to check payment amounts on upload, logging every result for staff review without blocking applicants.
 
-#### **[Sairahat 10 Platform & Minigames](https://github.com/Sairahut10-IT-KMITL/sairahat10-monorepo)** · Jul – Aug 2025
+#### **[Sairahat 10 Platform](https://github.com/Sairahut10-IT-KMITL/sairahat10-monorepo)** · Jul – Aug 2025
 *Full-Stack Developer* — Orientation and mentorship platform for IT KMITL students.
-- Built freshman and sophomore registration flows with auto-saved drafts and role-based routing (Next.js 15, tRPC, PostgreSQL).
-- Built game rooms with 6-digit passcodes, join-conflict handling and polling-based status updates using TanStack Query.
+- Built the freshman and sophomore registration pages with role-based redirects, including auto-saved drafts for freshmen (Next.js 15, tRPC, PostgreSQL).
+- Built most of the game-room feature, with 6-digit passcodes, join-conflict handling and polling-based status updates using TanStack Query.
 
 #### **[ITCAMP 21 Portal](https://github.com/itcamp-21/itcamp-21)** · Jan – Mar 2025
 *Frontend Developer* — Website for the previous edition of the camp.
